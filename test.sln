@@ -2,6 +2,8 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "test", "test\test.csproj", "{C2C78D6A-AF20-42D4-BFCB-D6E9AFD980F7}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KamsoftCSharpTask.Tests", "KamsoftCSharpTask.Tests\KamsoftCSharpTask.Tests.csproj", "{A4065379-45DC-4660-B94A-432EE8850CA4}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -12,5 +14,9 @@ Global
 		{C2C78D6A-AF20-42D4-BFCB-D6E9AFD980F7}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{C2C78D6A-AF20-42D4-BFCB-D6E9AFD980F7}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{C2C78D6A-AF20-42D4-BFCB-D6E9AFD980F7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A4065379-45DC-4660-B94A-432EE8850CA4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A4065379-45DC-4660-B94A-432EE8850CA4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A4065379-45DC-4660-B94A-432EE8850CA4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A4065379-45DC-4660-B94A-432EE8850CA4}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
